@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+debug_frames/
+yolov8n.pt
+.venv/
+venv/

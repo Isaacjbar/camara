@@ -1,0 +1,8 @@
+requests
+python-dotenv
+opencv-python
+ultralytics
+fast-alpr[onnx]
+# fast-alpr arrastra opencv-python-headless como dependencia y pisa opencv-python
+# (se pierde cv2.imshow). Si reinstalas todo desde cero, al final corre:
+#   pip uninstall -y opencv-python-headless opencv-python && pip install opencv-python
